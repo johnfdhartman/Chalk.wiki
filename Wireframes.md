@@ -1,1 +1,1 @@
-![Session Form Wireframe](https://imgur.com/OqR97wl)
+![Session Form Wireframe](https://i.imgur.com/OqR97wl.png)
