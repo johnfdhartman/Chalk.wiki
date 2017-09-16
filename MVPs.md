@@ -1,7 +1,7 @@
 
-1. ##Account creation, login, and guest account login
-2. ##Production Readme + Hosting on Heroku
-3. ##Lessons
+1. ## Account creation, login, and guest account login
+2. ## Production Readme + Hosting on Heroku
+3. ## Lessons
 * Create and save lessons
 * Smooth, fast playback
 * Adequate styling
