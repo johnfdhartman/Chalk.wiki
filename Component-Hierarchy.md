@@ -1,10 +1,10 @@
 * Root
   * NavBar
 
-  State: `session`
+    State: `session`
   * MainPage
 
-  State:   `session`
+    State:   `session`
     * FrontPage
 
     State: `session, lessons`
