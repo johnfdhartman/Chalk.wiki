@@ -11,7 +11,6 @@
     * Whiteboard
 
     State: ```session, lessons[:lessonId]```
-
       * Clock
     State: lessons[:lessonId]
       * MarkerTools
