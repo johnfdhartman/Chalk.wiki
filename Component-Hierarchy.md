@@ -2,7 +2,7 @@
   * NavBar
 
   State:    
-     session
+       session
 
   * MainPage
   State:    session 
