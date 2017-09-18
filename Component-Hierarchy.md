@@ -1,16 +1,14 @@
 * Root
   * NavBar
-
-    State: `session`
+    - State: `session`
   * MainPage
-
-    State:   `session`
+    - State: `session`
     * FrontPage
 
     State: `session, lessons`
     * Whiteboard
 
-    State: `session, lessons[:lessonId]`
+      State: `session, lessons[:lessonId]`
       * Clock
     State: lessons[:lessonId]
       * MarkerTools
