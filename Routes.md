@@ -1,4 +1,4 @@
-##API Routes
+## API Routes
 ### `user` + `users`
 * `GET /api/user/:id` returns specified user and lesson thumbnails
 * `GET /api/users` returns users specified by `params`
