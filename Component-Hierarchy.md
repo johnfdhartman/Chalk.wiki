@@ -1,6 +1,6 @@
 * Root
   * NavBar
-  ** MainPage
+  * MainPage
     ***FrontPage
     ***Whiteboard
 ****Clock
