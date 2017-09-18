@@ -9,7 +9,7 @@
 * `GET /api/lesson/:id` returns lesson and all rendering data
 * `POST /api/lessons` saves new lesson to database
 
-##Frontend Routes
+## Frontend Routes
 * `/#/` displays the frontpage
 * `/user/:id` shows the relevant user's profile
 * `/#/all` displays the index page
