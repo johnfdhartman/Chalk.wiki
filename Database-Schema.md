@@ -4,7 +4,7 @@
 |`id`        | `int`     | `primary_key`   |
 |`username`  | `string`  | `not_null`, `unique` |
 |`img_url`   | `string`  |       |
-|`bio`       | `text` .  |       |
+|`bio`       | `text`   |       |
 |`password_digest`| `string` | `not_null`|
 |`session_token`| `string` |     |
  
@@ -13,5 +13,5 @@
 |------------|-----------|--------|
 |`id`        | `int`     |`primary_key`   |
 |`audio_url` | `string`   |        |
-|`render_data`| `text .   | `not_null`|
+|`render_data`| `text`   | `not_null`|
 |`author_id` | `int` .   | `not_null |
