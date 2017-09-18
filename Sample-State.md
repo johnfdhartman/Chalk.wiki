@@ -1,4 +1,4 @@
-{
+```{
   entities: {
     users: {
       1: {
@@ -37,4 +37,4 @@
   errors: {
     login: ['incorrect username or password']
   }
-};
+}```
