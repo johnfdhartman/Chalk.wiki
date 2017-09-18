@@ -11,7 +11,7 @@
 
 ## Frontend Routes
 * `/#/` displays the frontpage
-* `/user/:id` shows the relevant user's profile
+* `/#/user/:id` shows the relevant user's profile
 * `/#/all` displays the index page
 * `/#/create` displays the create whiteboard
 * `/#/lesson` displays the viewing whiteboard
