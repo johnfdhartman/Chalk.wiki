@@ -4,7 +4,7 @@
   * MainPage
     - State: `session`
     * FrontPage
-      - State: `session, lessons`
+      - State: `session, lessons, errors`
       - Route: `/#/`
     * Whiteboard
       - State: `session, lessons[:lessonId]`
