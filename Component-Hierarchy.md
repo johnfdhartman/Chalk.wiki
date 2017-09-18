@@ -1,7 +1,8 @@
 * Root
   * NavBar
 
-  State:    session
+  State:    
+     session
 
   * MainPage
   State:    session 
