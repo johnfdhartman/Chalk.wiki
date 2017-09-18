@@ -5,8 +5,10 @@
     - State: `session`
     * FrontPage
       - State: `session, lessons`
+      - Route: `/#/`
     * Whiteboard
       - State: `session, lessons[:lessonId]`
+      - Route: `/#/lessons/:id` or `/#/lessons/new`
       * Clock
         - State: `lessons[:lessonId]`
       * MarkerTools
@@ -15,9 +17,14 @@
         - State: `lessons[:lessonId]`
     * Profile
       - State: `session, lessons, users[:userId]`
+      - Route: `/#/users/userId`
       * UserInfo
-        - `users[:userId]`
+        -State: `users[:userId]`
       * LessonThumbnail
-        - `lessons[:lessonId]`
+        -State: `lessons[:lessonId]`
+    * Index
+      - State: `lessons'
+      - Route: `/#/lessons/all`
+      * LessonThumbnail
   * Footer
 
