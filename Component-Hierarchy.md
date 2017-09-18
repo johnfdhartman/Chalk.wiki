@@ -1,8 +1,8 @@
 * Root
-** NavBar
-** MainPage
-***FrontPage
-***Whiteboard
+  * NavBar
+  ** MainPage
+    ***FrontPage
+    ***Whiteboard
 ****Clock
 ****MarkerTools
 ****Controls
