@@ -8,16 +8,16 @@
     * Whiteboard
       - State: `session, lessons[:lessonId]`
       * Clock
-        - State: lessons[:lessonId]
+        - State: `lessons[:lessonId]`
       * MarkerTools
-        - State: lessons[:lessonId]
+        - State: `lessons[:lessonId]`
       * Controls
-        - State: lessons[:lessonId]
+        - State: `lessons[:lessonId]`
     * Profile
-      - State: session, lessons, users[:userId]
+      - State: `session, lessons, users[:userId]`
       * UserInfo
-        - users[:userId]
+        - `users[:userId]`
       * LessonThumbnail
-        - lessons[:lessonId]
+        - `lessons[:lessonId]`
   * Footer
 
