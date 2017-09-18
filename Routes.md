@@ -8,6 +8,7 @@
 * `GET /api/lessons` returns lesson thumbnails specified by params
 * `GET /api/lesson/:id` returns lesson and all rendering data
 * `POST /api/lessons` saves new lesson to database
+* `DELETE /api/lesson/:id` deletes a lesson
 
 ## Frontend Routes
 * `/#/` displays the frontpage
