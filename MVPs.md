@@ -1,22 +1,30 @@
+# Core MVPs
 
 ## 1. Account creation, login, and guest account login
-## 2. Production Readme + Hosting on Heroku
-## 3. Lessons
-* Create and save lessons
-* Smooth, fast playback
-* Adequate styling
-* Some seeds
-## 4. Dashboard & Profile
+## 2. Production Readme 
+## 3. Hosting on Heroku
+## 4. Lesson Creation
+* Create lessons with basic tools
+* Save to database
+* Smooth styling and navigation
+* Start seeding DB
+## 5. Lesson playback
+* ViewLesson page with smooth playback and navigation
+* Fast loading, not buggy
+## 6. Profile
 * Instructors can display lessons, display picture, personal bio
 * Users can edit profiles 
 * Adequate styling
-## 5. Front page
+## 7. Dashboard
 * Display all lessons, sorted how time of creation
 * Adequate styling & smooth navigation
-## 6. Additional lesson creation tools
+
+#Bonus MVPs
+## B1. Additional lesson creation tools
 * Different marker colours and thickness
 * Audio recording and playback
-## 7. Courses
+## B2. Courses
 * Allow instructors to group lessons into 'courses'
 * Allow users to subscribe to courses
 * Adequate styling and navigation
+
