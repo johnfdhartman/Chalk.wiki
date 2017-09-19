@@ -18,6 +18,7 @@
 ## 7. Dashboard
 * Display all lessons, sorted how time of creation
 * Adequate styling & smooth navigation
+* Basic search
 
 # Bonus MVPs
 
