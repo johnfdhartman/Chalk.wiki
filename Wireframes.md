@@ -1,5 +1,5 @@
 ## Front Page
-![Front Page](https://i.imgur.com/Srbqu8e.png)
+![Front Page](https://i.imgur.com/xhMq9LA.png)
 ## Create Lesson
 ![Create Lesson Wireframe](https://i.imgur.com/ceLFLk3.png)
 ## Profile
