@@ -19,7 +19,8 @@
 * Display all lessons, sorted how time of creation
 * Adequate styling & smooth navigation
 
-#Bonus MVPs
+# Bonus MVPs
+
 ## B1. Additional lesson creation tools
 * Different marker colours and thickness
 * Audio recording and playback
