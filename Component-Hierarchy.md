@@ -2,11 +2,10 @@
   * NavBar
     - State: `session`
   * MainPage
-    - State: `session`
     * FrontPage
       - State: `session, lessons, errors`
       - Route: `/#/`
-    * Whiteboard
+    * Whiteboard + WhiteboardContainer
       - State: `session, lessons[:lessonId]`
       - Route: `/#/lessons/:id` or `/#/lessons/new`
       * Clock
@@ -18,11 +17,11 @@
     * Profile
       - State: `session, lessons, users[:userId]`
       - Route: `/#/users/userId`
-      * UserInfo
+      * UserInfo + UserInfoContainer
         -State: `users[:userId]`
-      * LessonThumbnail
+      * LessonThumbnail + LessonThumbnailContainer
         -State: `lessons[:lessonId]`
-    * Index
+    * Index + IndexContainer
       - State: `lessons'
       - Route: `/#/lessons/all`
       * LessonThumbnail
