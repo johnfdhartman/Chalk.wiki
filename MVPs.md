@@ -28,4 +28,4 @@
 * Allow instructors to group lessons into 'courses'
 * Allow users to subscribe to courses
 * Adequate styling and navigation
-
+## B3. Search
